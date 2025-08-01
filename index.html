@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AluCar - Car Rental</title>
+  <link rel="stylesheet" type="text/css" href="estilo.css">
+</head>
+<body>
+  <header class="secao-topo">
+    <p class="secao-largura-limitada">AluCar</p>
+  </header>
+
+  <section class="secao-background-capa">
+    <div class="secao-background-conteudo">
+      <div class="secao-largura-limitada">
+        <h1>AluCar</h1>
+        <h2>Car Rental</h2>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao-largura-limitada secao-conteudo">
+    <h3>About Us</h3>
+    <p>For 45 years providing safe and reliable vehicle rentals. We offer the best prices and models on the market.</p>
+    <img class="img-conteudo" src="img/img1.jpg" alt="Image 1">
+    <img class="img-conteudo" src="img/img2.jpg" alt="Image 2">
+    <img class="img-conteudo" src="img/img3.jpg" alt="Image 3">
+    <p><span>AluCar is committed to quality.</span></p>
+    <p><span>The best cars are here!</span></p>
+    <p><span>24-hour assistance.</span></p>
+  </section>
+
+  <div class="secao-background-divisao">
+    <h3>Contact</h3>
+  </div>
+
+  <main>
+    <section class="secao-largura-limitada secao-conteudo">
+      <h3>Registration Review</h3>
+      <p>Fill in the fields below and we will review your information.<br>If everything is correct, we will call you to schedule your visit to our store.</p>
+      <form method="post" action="https://www.devmedia.com.br/codigos/formularios/aula9/">
+        <fieldset>
+          <legend>Personal Information</legend>
+          <div class="grupo-campo">
+            <label>Name</label>
+            <input type="text" name="nome" placeholder="Enter your name" required>
+          </div>
+          <div class="grupo-campo">
+            <label>Date of Birth</label>
+            <input type="date" name="data_nascimento" required>
+          </div>
+          <div class="grupo-campo">
+            <label>Phone</label>
+            <input type="tel" name="telefone" placeholder="(XX) XXXXX-XXXX" required>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Driver's License</legend>
+          <div class="grupo-campo">
+            <label>Registration Number</label>
+            <input type="number" name="numero_registro" placeholder="Enter your license number" required>
+          </div>
+          <div class="grupo-campo">
+            <label>Expiration Date</label>
+            <input type="date" name="validade" required>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Car</legend>
+          <div class="grupo-campo">
+            <label>Car Model</label>
+            <select name="carro" required>
+              <option value="">Choose a car</option>
+              <optgroup label="Volkswagen">
+                <option value="gol">Gol</option>
+                <option value="golf">Golf</option>
+                <option value="fox">Fox</option>
+              </optgroup>
+              <optgroup label="Fiat">
+                <option value="uno">Uno</option>
+                <option value="siena">Siena</option>
+                <option value="Palio">Palio</option>
+              </optgroup>
+              <optgroup label="Nissan">
+                <option value="frontier">Frontier</option>
+                <option value="versa">Versa</option>
+                <option value="skyline">Skyline GT-R</option>
+              </optgroup>
+            </select>
+          </div>
+        </fieldset>
+        <button type="submit">Submit Information</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>Copyright 2022 - AluCar</p>
+  </footer>
+</body>
+</html>
